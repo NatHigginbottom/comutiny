@@ -140,10 +140,11 @@ section { padding: 96px 0; }
   margin-top: 64px;
 }
 @media (max-width: 860px) { .org-grid { grid-template-columns: 1fr; max-width: 480px; margin-inline: auto; } }
-.org-card { text-align: center; }
+.org-card { text-align: center; display: flex; flex-direction: column; align-items: center; }
 .org-card img { margin: 0 auto 20px; max-height: 90px; width: auto; }
 .org-card p { font-size: 0.95rem; text-align: justify; }
 .org-card strong { color: var(--dark); }
+.org-cta { margin-top: 24px; }
 
 /* What we do */
 .services-section { background: var(--light-bg); }
@@ -155,7 +156,8 @@ section { padding: 96px 0; }
 @media (max-width: 860px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
 .service-card { text-align: center; }
 .service-card .service-icon {
-  width: 64px; height: 64px;
+  display: inline-flex;
+  width: 36px; height: 36px;
   margin: 0 auto 20px;
   color: var(--orange);
 }
@@ -182,6 +184,14 @@ section { padding: 96px 0; }
 @media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; max-width: 320px; } }
 .contact-grid strong { color: #fff; display: block; margin-bottom: 8px; }
 .contact-grid a { color: var(--orange); }
+.powered-by {
+  text-align: center;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+}
 
 /* Footer */
 .site-footer {
