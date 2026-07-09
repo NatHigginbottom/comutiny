@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Films | CoMutiny</title>
+<meta name="description" content="Feature and short films from CoMutiny: Turbulence, 500 Miles North, The Vanishing Man, The Offering and Volatile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">
+      <img src="../assets/images/comutiny-orange.png" alt="CoMutiny" width="200" height="42">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/360film/">360</a>
+      <a href="/films/">Films</a>
+      <a href="/showreel/">Showreel</a>
+      <a href="/work/">Work</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero" style="background-image:url('../assets/images/turbulence-resize.jpg')">
+    <div class="page-hero-inner">
+      <h1>Films</h1>
+      <p>Whether short or feature, our film mojo is high production value storytelling that doesn&rsquo;t hold anything back.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap simple-list">
+      <div class="film-row">
+        <img src="../assets/images/turbulence-resize.jpg" alt="Turbulence">
+        <div>
+          <h3>Turbulence</h3>
+          <p>Feature Drama &mdash; Distributed</p>
+        </div>
+      </div>
+      <div class="film-row">
+        <img src="../assets/images/500Miles-1235-resize.jpg" alt="500 Miles North">
+        <div>
+          <h3>500 Miles North</h3>
+          <p>Feature Drama &mdash; Post Production</p>
+        </div>
+      </div>
+      <div class="film-row">
+        <img src="../assets/images/vanishing-man-resize.jpg" alt="The Vanishing Man">
+        <div>
+          <h3>The Vanishing Man</h3>
+          <p>Short Action &mdash; Feature in Development &mdash; <a href="http://vanishing.comutiny.co.uk" target="_blank" rel="noopener">vanishing.comutiny.co.uk</a></p>
+        </div>
+      </div>
+      <div class="film-row">
+        <img src="../assets/images/offering-resize.jpg" alt="The Offering">
+        <div>
+          <h3>The Offering</h3>
+          <p>Short Dance &mdash; Premiered &mdash; <a href="http://theoffering.comutiny.co.uk" target="_blank" rel="noopener">theoffering.comutiny.co.uk</a></p>
+        </div>
+      </div>
+      <div class="film-row">
+        <img src="../assets/images/volatile.jpg" alt="Volatile">
+        <div>
+          <h3>Volatile</h3>
+          <p>Feature-length Action &mdash; In Production</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Powered by CoMutiny</div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-header nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}());
+</script>
+
+</body>
+</html>

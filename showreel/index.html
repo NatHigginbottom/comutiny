@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showreel | CoMutiny</title>
+<meta name="description" content="CoMutiny showreel &mdash; let's make something completely revolutionary together.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">
+      <img src="../assets/images/comutiny-orange.png" alt="CoMutiny" width="200" height="42">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/360film/">360</a>
+      <a href="/films/">Films</a>
+      <a href="/showreel/">Showreel</a>
+      <a href="/work/">Work</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero" style="background-image:url('../assets/images/rebellabs.jpg')">
+    <div class="page-hero-inner">
+      <h1>Showreel</h1>
+      <p>Let&rsquo;s make something completely revolutionary together&hellip;</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="showreel-embed">
+      <div class="ratio">
+        <iframe src="https://www.youtube.com/embed/dNCdqOlJDEs" title="CoMutiny Showreel" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Powered by CoMutiny</div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-header nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}());
+</script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work | CoMutiny</title>
+<meta name="description" content="Case studies from CoMutiny's work with ASDA, Chef & Brewer, Alton Towers, PFEG, Goodyear and Selfridges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">
+      <img src="../assets/images/comutiny-orange.png" alt="CoMutiny" width="200" height="42">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/360film/">360</a>
+      <a href="/films/">Films</a>
+      <a href="/showreel/">Showreel</a>
+      <a href="/work/">Work</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero" style="background-image:url('../assets/images/rebellabs.jpg')">
+    <div class="page-hero-inner">
+      <h1>Our Work</h1>
+      <p>No matter what the project, we strive with passion and purpose to create positive change.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Case Studies</h2>
+        <hr class="rule">
+      </div>
+      <div class="work-grid">
+        <a class="work-card" href="/chefbrewer/">
+          <img src="../assets/images/2.jpg" alt="Chef & Brewer">
+          <div class="work-card-label"><span>Chef &amp; Brewer</span><strong>From Gate to Plate</strong></div>
+        </a>
+        <a class="work-card" href="/asda/">
+          <img src="../assets/images/4.png" alt="ASDA & ABP">
+          <div class="work-card-label"><span>Asda &amp; ABP</span><strong>A Steak in the Future</strong></div>
+        </a>
+        <a class="work-card" href="/oblivion360/">
+          <img src="../assets/images/oblivion.jpg" alt="Alton Towers Oblivion">
+          <div class="work-card-label"><span>Alton Towers</span><strong>Oblivion 360&deg;</strong></div>
+        </a>
+        <a class="work-card" href="/pfeg/">
+          <img src="../assets/images/1-4.png" alt="PFEG">
+          <div class="work-card-label"><span>PFEG</span><strong>Personal Finance Education</strong></div>
+        </a>
+        <a class="work-card" href="/goodyeareagle/">
+          <img src="../assets/images/goodyear.jpg" alt="Goodyear">
+          <div class="work-card-label"><span>Goodyear</span><strong>#GoodyearEagle</strong></div>
+        </a>
+        <a class="work-card" href="/selfridgeslive/">
+          <img src="../assets/images/selfridges.jpg" alt="Selfridges">
+          <div class="work-card-label"><span>Selfridges</span><strong>Live + Loud</strong></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Want more?</h2>
+        <hr class="rule">
+        <p style="max-width:640px;margin:0 auto;">We've worked with some fantastic organisations over the years &mdash; here are a few more.</p>
+      </div>
+      <div class="client-strip">
+        <figure><img src="../assets/images/global.jpg" alt="Global Radio"><figcaption>Global Radio</figcaption></figure>
+        <figure><img src="../assets/images/pfeg2.jpg" alt="PFEG"><figcaption>PFEG</figcaption></figure>
+        <figure><img src="../assets/images/nhs.jpg" alt="NHS"><figcaption>NHS</figcaption></figure>
+        <figure><img src="../assets/images/metal.jpg" alt="Home of Metal"><figcaption>Home of Metal</figcaption></figure>
+        <figure><img src="../assets/images/alstom.jpg" alt="Alstom"><figcaption>Alstom</figcaption></figure>
+        <figure><img src="../assets/images/bourg.jpg" alt="Bourg & Tibourg"><figcaption>Bourg &amp; Tibourg</figcaption></figure>
+        <figure><img src="../assets/images/gph.jpg" alt="Gramercy Park Hotel"><figcaption>Gramercy Park Hotel</figcaption></figure>
+        <figure><img src="../assets/images/bbc.jpg" alt="BBC"><figcaption>BBC</figcaption></figure>
+        <figure><img src="../assets/images/chef.jpg" alt="Chef & Brewer"><figcaption>Chef &amp; Brewer</figcaption></figure>
+        <figure><img src="../assets/images/global2.jpg" alt="Capital FM"><figcaption>Capital FM</figcaption></figure>
+        <figure><img src="../assets/images/greenstem.jpg" alt="Greenstem"><figcaption>Greenstem</figcaption></figure>
+        <figure><img src="../assets/images/capital.jpg" alt="Capital TV"><figcaption>Capital TV</figcaption></figure>
+        <figure><img src="../assets/images/lemonade.jpg" alt="Lemonade LA"><figcaption>Lemonade LA</figcaption></figure>
+        <figure><img src="../assets/images/1-2.png" alt="ETRMA"><figcaption>ETRMA</figcaption></figure>
+        <figure><img src="../assets/images/Retail.jpg" alt="Retail Birmingham"><figcaption>Retail Birmingham</figcaption></figure>
+        <figure><img src="../assets/images/army.jpg" alt="Army"><figcaption>Army</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Powered by CoMutiny</div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-header nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}());
+</script>
+
+</body>
+</html>

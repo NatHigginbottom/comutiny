@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASDA &amp; ABP | CoMutiny</title>
+<meta name="description" content="A Steak in the Future &mdash; imagining a frictionless customer journey in the near future for ASDA & ABP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">
+      <img src="../assets/images/comutiny-orange.png" alt="CoMutiny" width="200" height="42">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/360film/">360</a>
+      <a href="/films/">Films</a>
+      <a href="/showreel/">Showreel</a>
+      <a href="/work/">Work</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero" style="background-image:url('../assets/images/2-2.png')">
+    <div class="page-hero-inner">
+      <h1>ASDA &amp; ABP</h1>
+      <p>A Steak in the Future</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap case-content">
+      <p>We were tasked with imagining a frictionless customer journey in the near future. We were given free reign to explore a seamless, ideal customer experience.</p>
+
+      <div class="case-video">
+        <div class="ratio">
+          <iframe src="https://www.youtube.com/embed/UMbNRTGwDJo" title="ASDA & ABP - A Steak in the Future" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <p>Following a couple, planning a dinner party. They call on a range of ASDA solutions &amp; experts to help them personalise their shopping experience. From choosing the right wine to accompany a good steak through to allergen advice for guests.</p>
+      <p>This particular brief pushed the team to find an engaging narrative that toed the delicate line between what near future technology could potentially do and what customers would like it to do. ASDA felt we hit the nail on the head.</p>
+      <p>ABP were really excited to show ASDA their vision for the future in an unconventional way, even hopping on a private plane and demoing it on a personalised iPad. The client really felt they had a stake in the future.</p>
+    </div>
+
+    <div class="case-gallery wrap">
+      <img src="../assets/images/2-2.png" alt="ASDA & ABP still 1">
+      <img src="../assets/images/3.png" alt="ASDA & ABP still 2">
+      <img src="../assets/images/4.png" alt="ASDA & ABP still 3">
+    </div>
+
+    <div class="case-back"><a href="/work/">&larr; Back to Work</a></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Powered by CoMutiny</div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-header nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}());
+</script>
+
+</body>
+</html>
