@@ -128,7 +128,7 @@ section { padding: 96px 0; }
 .section-head.purple h2 { color: var(--purple); }
 
 /* Welcome / intro text */
-.intro-text { max-width: 820px; margin: 0 auto; text-align: center; }
+.intro-text { text-align: center; }
 .intro-text p { margin: 0 0 1.3em; }
 .intro-text strong { color: var(--dark); }
 
@@ -142,7 +142,7 @@ section { padding: 96px 0; }
 @media (max-width: 860px) { .org-grid { grid-template-columns: 1fr; max-width: 480px; margin-inline: auto; } }
 .org-card { text-align: center; }
 .org-card img { margin: 0 auto 20px; max-height: 90px; width: auto; }
-.org-card p { font-size: 0.95rem; }
+.org-card p { font-size: 0.95rem; text-align: justify; }
 .org-card strong { color: var(--dark); }
 
 /* What we do */
@@ -153,7 +153,13 @@ section { padding: 96px 0; }
   gap: 32px;
 }
 @media (max-width: 860px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
-.service-card { text-align: center; background: #fff; padding: 40px 24px; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.05); }
+.service-card { text-align: center; }
+.service-card .service-icon {
+  width: 64px; height: 64px;
+  margin: 0 auto 20px;
+  color: var(--orange);
+}
+.service-card .service-icon svg { width: 100%; height: 100%; }
 .service-card h4 { color: var(--orange); text-transform: uppercase; font-size: 1.05rem; letter-spacing: 0.03em; }
 .service-card p { font-size: 0.9rem; margin: 0; }
 
@@ -166,12 +172,14 @@ section { padding: 96px 0; }
 .contact-section h2 { color: #fff; text-align: center; }
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 40px;
   margin-top: 48px;
   text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
 }
-@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; } }
+@media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; max-width: 320px; } }
 .contact-grid strong { color: #fff; display: block; margin-bottom: 8px; }
 .contact-grid a { color: var(--orange); }
 
