@@ -168,7 +168,7 @@ section { padding: 96px 0; }
 
 /* Clients */
 .clients-section { text-align: center; }
-.clients-section img { margin: 0 auto; }
+.clients-section img { margin: 0 auto; height: auto; }
 
 /* Contact */
 .contact-section { background: var(--dark); color: #eee; padding-bottom: 32px; }
